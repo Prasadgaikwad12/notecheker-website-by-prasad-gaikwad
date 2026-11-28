@@ -1,0 +1,6 @@
+{
+  "name": "NotesChecker AI",
+  "description": "Free AI-powered study notes analyzer for Class 11 and Class 12 CBSE/NCERT and Maharashtra State Board students. Developed by Prasad Gaikwad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
